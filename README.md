@@ -11,7 +11,7 @@ npm run build   # gera dist/ (arquivos estáticos)
 
 ## Publicação
 
-O jogo roda no GitHub Pages. A cada push na `main`, o workflow
+O jogo roda no GitHub Pages. A cada push na `master`, o workflow
 `.github/workflows/deploy.yml` faz o build e publica a pasta `dist/`. Em
 Settings → Pages, o campo Source precisa estar em **GitHub Actions**.
 
