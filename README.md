@@ -9,6 +9,12 @@ npm run dev     # http://localhost:5173
 npm run build   # gera dist/ (arquivos estáticos)
 ```
 
+## Publicação
+
+O jogo roda no GitHub Pages. A cada push na `main`, o workflow
+`.github/workflows/deploy.yml` faz o build e publica a pasta `dist/`. Em
+Settings → Pages, o campo Source precisa estar em **GitHub Actions**.
+
 ## Controles
 
 | Tecla | Ação |
@@ -26,9 +32,9 @@ Todos os textos do jogo estão em inglês.
 ## Cheat mode
 
 Na tela de título, a linha **CHEATS** abre um prompt de código secreto. A
-pergunta é sobre a praia do ano novo; a resposta (sem diferença de maiúsculas,
-acentos ou espaços extras) está no comentário do topo de `src/cheat.ts`. Só o
-hash dela vai para o build.
+pergunta é sobre a praia do ano novo (sem diferença de maiúsculas, acentos ou
+espaços extras). A resposta não está no código: `src/cheat.ts` guarda só um hash
+dela (FNV-1a de 32 bits); para trocar a resposta, troque `ANSWER_HASH`.
 
 Com o cheat ligado, o Mochi fica musculoso (faixa na cabeça e braços enormes),
 os golpes saem bem mais rápidos e o saque sai pegando fogo, com tremida de tela.

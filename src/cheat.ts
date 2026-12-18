@@ -1,7 +1,8 @@
 // Secret code prompt that unlocks cheat mode.
 //
-// The answer is "pontal da cruz" (case and accents ignored). Only its hash
-// ships in the game, so it can't be read from the built JavaScript.
+// Only a hash of the answer is kept (after lower-casing it, dropping accents
+// and collapsing spaces), so it can't be read from the code. To change the
+// answer, put the hash of the new one in ANSWER_HASH.
 
 import { sfx } from './audio';
 import type { Input } from './input';
