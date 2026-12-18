@@ -124,7 +124,9 @@ export class Game {
       new HumanController(this.input, this.players[0]),
       new AIController(this.players[1], this.difficulty),
     ];
-    this.match = new Match(MATCH_LENGTHS[this.menuLength], this.names(), Math.random() < 0.5 ? 0 : 1);
+    // In cheat mode the human cat always serves first, to open with the fire serve.
+    const firstServer = this.cheatOn ? 0 : Math.random() < 0.5 ? 0 : 1;
+    this.match = new Match(MATCH_LENGTHS[this.menuLength], this.names(), firstServer);
     this.setupPoint();
   }
 
